@@ -71,12 +71,12 @@
       "**/*.(t|j)s"
     ],
     "coverageDirectory": "../coverage",
-    "testEnvironment": "node",
-    "lint-staged": {
-      "*.{ts,js}": [
-        "eslint --fix",
-        "prettier --write"
-      ]
-    }
+    "testEnvironment": "node"
+  },
+  "lint-staged": {
+    "*.{ts,js}": [
+      "eslint --fix",
+      "prettier --write"
+    ]
   }
 }
